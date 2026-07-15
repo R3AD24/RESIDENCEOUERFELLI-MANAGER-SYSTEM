@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, viewport-fit=cover" />
+    <title>Residence Ouerfelli — Gestion</title>
+    <meta name="description" content="Système de gestion immobilière — Residence Ouerfelli" />
+    <meta name="theme-color" content="#0a0a0c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- OneSignal Integration -->
+    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+    <script>
+      window.OneSignalDeferred = window.OneSignalDeferred || [];
+      OneSignalDeferred.push(async function(OneSignal) {
+        await OneSignal.init({
+          appId: "879baa87-481b-42ce-b357-c929712f3ec9",
+          safari_web_id: "web.onesignal.auto.590358f8-27c0-47d5-a3eb-31f3bec88b46",
+          notifyButton: {
+            enable: true,
+            position: 'bottom-right',
+            offset: {
+              bottom: '90px', /* Pushes the bell up above your bottom nav bar */
+              right: '15px'
+            }
+          },
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
